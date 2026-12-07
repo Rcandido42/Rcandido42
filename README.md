@@ -107,9 +107,9 @@ const ricardo = {
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rcandido42&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" />
+  <img height="180" src="./profile/stats.svg" alt="GitHub statistics" />
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rcandido42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="180" src="./profile/top-langs.svg" alt="Most used programming languages" />
 
   <br/><br/>
 
