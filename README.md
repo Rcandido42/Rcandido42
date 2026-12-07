@@ -6,7 +6,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code.;Building+creative+digital+experiences.;Always+learning.+Always+building." />
 
-  <br/>
+  <br/><br/>
 
   <img src="https://komarev.com/ghpvc/?username=rcandido42&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" />
   <a href="mailto:jrcricardinhocandido@gmail.com">
@@ -40,33 +40,33 @@ const ricardo = {
 ```
 
 - Building applications and exploring new technologies.
-- Passionate about web development, software and creative tools.
-- Always looking for new challenges and ways to improve.
-- Turning ideas into functional digital experiences.
+- Interested in software development, cybersecurity and creative projects.
+- I enjoy turning ideas into practical applications.
+- Always learning something new.
 
 ## Tech Stack
 
 **Languages**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cs" />
 </p>
 
 **Frontend & Backend**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,nodejs,bootstrap,sass" />
 </p>
 
 **Databases & Tools**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,figma,vscode,linux" />
 </p>
 
 **Creative & Game Development**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=unity,blender" />
 </p>
 
@@ -77,28 +77,26 @@ const ricardo = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Sonora-bot</h3>
-      <p align="center">
-        <a href="https://github.com/Rcandido42/Sonora-bot">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/github/stars/Rcandido42/Sonora-bot?style=flat-square&color=7c3aed&label=STARS" />
-        <img src="https://img.shields.io/github/languages/top/Rcandido42/Sonora-bot?style=flat-square&color=A78BFA" />
-      </p>
+      <h3>
+        <a href="https://github.com/Rcandido42/Sonora-bot">Sonora-bot</a>
+      </h3>
+      <p>Discord music bot for playing music in voice channels and bringing music functionality to Discord servers.</p>
+      <sub>Discord Bot · Music</sub>
+      <br/><br/>
+      <a href="https://github.com/Rcandido42/Sonora-bot">
+        <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-7c3aed?style=flat-square&logo=github&logoColor=white" />
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">PhantomPlayer</h3>
-      <p align="center">
-        <a href="https://github.com/Rcandido42/PhantomPlayer">
-          <img src="https://img.shields.io/badge/VIEW%20PROJECT-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/github/stars/Rcandido42/PhantomPlayer?style=flat-square&color=7c3aed&label=STARS" />
-        <img src="https://img.shields.io/github/languages/top/Rcandido42/PhantomPlayer?style=flat-square&color=A78BFA" />
-      </p>
+      <h3>
+        <a href="https://github.com/Rcandido42/PhantomPlayer">PhantomPlayer</a>
+      </h3>
+      <p>Steam utility designed to automate the process of farming trading cards.</p>
+      <sub>Steam · Automation · Utility</sub>
+      <br/><br/>
+      <a href="https://github.com/Rcandido42/PhantomPlayer">
+        <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-7c3aed?style=flat-square&logo=github&logoColor=white" />
+      </a>
     </td>
   </tr>
 </table>
@@ -109,13 +107,13 @@ const ricardo = {
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rcandido42&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rcandido42&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" />
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rcandido42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rcandido42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
   <br/><br/>
 
-  <img src="https://streak-stats.demolab.com?user=rcandido42&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=rcandido42&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
@@ -124,13 +122,11 @@ const ricardo = {
 ## Contribution Activity
 
 <div align="center">
-
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rcandido42/rcandido42/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rcandido42/rcandido42/output/github-contribution-grid-snake.svg" />
     <img src="https://raw.githubusercontent.com/rcandido42/rcandido42/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation" />
   </picture>
-
 </div>
 
 ---
@@ -139,7 +135,7 @@ const ricardo = {
 
   ### Thanks for visiting!
 
-  <i>Always creating something new.</i>
+  <i>Always learning. Always building.</i>
 
   <br/><br/>
 
