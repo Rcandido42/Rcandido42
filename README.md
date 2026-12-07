@@ -74,17 +74,34 @@ const ricardo = {
 
 ## Featured Projects
 
-<div align="center">
-
-  <a href="https://github.com/Rcandido42/Sonora-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rcandido42&repo=Sonora-bot&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Sonora-bot" />
-  </a>
-
-  <a href="https://github.com/Rcandido42/PhantomPlayer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rcandido42&repo=PhantomPlayer&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="PhantomPlayer" />
-  </a>
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Sonora-bot</h3>
+      <p align="center">
+        <a href="https://github.com/Rcandido42/Sonora-bot">
+          <img src="https://img.shields.io/badge/VIEW%20PROJECT-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Rcandido42/Sonora-bot?style=flat-square&color=7c3aed&label=STARS" />
+        <img src="https://img.shields.io/github/languages/top/Rcandido42/Sonora-bot?style=flat-square&color=A78BFA" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">PhantomPlayer</h3>
+      <p align="center">
+        <a href="https://github.com/Rcandido42/PhantomPlayer">
+          <img src="https://img.shields.io/badge/VIEW%20PROJECT-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Rcandido42/PhantomPlayer?style=flat-square&color=7c3aed&label=STARS" />
+        <img src="https://img.shields.io/github/languages/top/Rcandido42/PhantomPlayer?style=flat-square&color=A78BFA" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
